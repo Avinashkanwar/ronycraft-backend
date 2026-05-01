@@ -1,5 +1,5 @@
-asgiref==3.11.0
-Django==6.0.1
+asgiref==3.11.1
+Django==5.2.13
 django-cors-headers==4.9.0
 djangorestframework==3.16.1
 python-dotenv==1.2.1
@@ -9,3 +9,7 @@ dj-rest-auth==6.0.0
 django-allauth==65.3.0
 Pillow==11.1.0
 dj-database-url==3.1.2
+psycopg2-binary==2.9.9
+requests==2.32.3
+
+
